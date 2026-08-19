@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 I’m currently learning<br>I am a student of Computer applications 
+🌱 I am a BCA student with hands-on experience building full-stack web applications using JavaScript, React.js, Node.js, Express.js, and MongoDB. I have developed and deployed practical projects, including an ATS-friendly Resume Builder with a React frontend, Node/Express backend, MongoDB integration, REST APIs, authentication, and cloud deployment. I also have a foundation in Python, Java, SQL, and software development concepts. I am a fast learner, comfortable working on practical problems, and currently expanding my skills in TypeScript, Next.js, PostgreSQL, Docker, and AI integration. I believe my combination of technical fundamentals, project experience, and willingness to learn makes me a strong candidate for an entry-level Full Stack Developer role.
 
 
 ## 🌐 Socials:
